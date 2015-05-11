@@ -1,3 +1,5 @@
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
+
 Welcome to the el_java_lib wiki!
 
 ##组合模型：球盒模型 —— 盒可为空##
